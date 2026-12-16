@@ -37,6 +37,9 @@
 - **Pokémon Red via Reinforcement Learning** — Pleines, Addis, Rubinstein, Zimmer, Preuss, Whidden (2025). Deep RL baseline agent that completes an initial segment of Pokémon Red up to Cerulean City, addressing challenges of open-world RPGs as RL testbeds.
   [[Paper]](https://arxiv.org/abs/2502.19920) [[GitHub]](https://github.com/PWhiddy/PokemonRedExperiments)
 
+- **Eight Badges and a Diary: Measuring Help, Cost and Self-Report in a Claude Agent Playing Pokémon Emerald** — Dutton, Claude (2026). Working paper, not peer reviewed. A logged case study of Claude agents playing Pokémon Emerald and the fan-made hard mode Emerald Kaizo through a text harness for days at a time, measuring how much human help each run needed, what it cost, and whether the agent's own diary can be checked against the record. Every message sent to the agent is kept and graded for the game information it gave.
+  [[Paper]](https://github.com/JacksonDutton/claude-plays-emerald-kaizo/tree/main/paper) [[DOI]](https://doi.org/10.5281/zenodo.23751628) [[GitHub]](https://github.com/JacksonDutton/claude-plays-emerald-kaizo)
+
 ### Benchmarks & Competitions
 
 - **The PokéAgent Challenge: Competitive and Long-Context Learning at Scale** — Karten, Grigsby, Milani, Vodrahalli, Zhang, Fang, Zhu, Jin (2025). NeurIPS 2025 competition with two tracks: competitive battling and RPG speedrunning. Features access to 3.5M+ battle dataset for advancing AI decision-making and long-horizon planning.
